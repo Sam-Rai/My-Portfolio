@@ -1,0 +1,19 @@
+.back-link {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 1rem;
+    color: var(--color-accent);
+    font-weight: 700;
+}
+
+.back-link::before {
+    content: "\2190";
+    font-size: 1.2em;
+    transition: transform 160ms ease;
+}
+
+.back-link:hover::before {
+    transform: translateX(-3px);
+}

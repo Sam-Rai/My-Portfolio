@@ -1,350 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <!-- Required meta tags - Bootstrap -->
+<head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@master/devicon.min.css">
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-        <link rel="stylesheet" href="assets/css/styles.css">
-
-        <!-- =====BOX ICONS===== -->
-
-
-        <title>Portfolio website complete</title>
-    </head>
-    <body>
-        <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
-        <!--===== HEADER =====-->
-        <header class="l-header">
-            <nav class="nav bd-grid">
-                <div>
-                    <a href="#" class="nav__logo">Sam Rai</a>
-                </div>
-
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item"><a href="#home" class="nav__link" class="home">Home</a></li>
-                        <li class="nav__item"><a href="#about" class="nav__link" class="about">About</a></li>
-                        <li class="nav__item"><a href="#skills" class="nav__link" class="skills">Skills</a></li>
-                        <li class="nav__item"><a href="#work" class="nav__link" class="work">Projects</a></li>
-                        <li class="nav__item"><a href="#contact" class="nav__link" class="contact">Contact</a></li>
-                       <!-- <li class="nav__item"><a href="https://www.linkedin.com/in/shubham-singh-2807/" class="nav__link"><i class='bx bxl-linkedin'></i></a></li> --> 
-                        <li class="nav__item"><a href="https://github.com/Sam-Rai?tab=projects" class="nav__link"><i class='bx bxl-github' ></i></a></li>
-
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class='bx bx-menu'></i>
-                </div>
-            </nav>
-        </header>
-
-        <main class="l-main">
-            <!--===== HOME =====-->
-            <section class="home bd-grid" id="home" style="margin-right:auto; margin-left:auto; margin-top:0px ; margin-bottom:-150px;">
-                <div class="home__data">
-                    <h1 class="home__title" align="left">Hi,<br>I am <span class="home__title-color">Sam,<br> a passionate and experienced software engineer with a strong background in developing scalable and efficent software solutions.<br></h1>
-                        
-                    <!-- <a href="#" class="button">Contact</a> -->
-                </div>
-                
-                <div class="home__img">
-                    <img src="assets/img/mypic_2011.png" alt="" style="position:absolute; bottom:420px; align:"centre" ;" >
-                </div>
-                
-            </section>
-            <!--===== ABOUT =====-->
-            <section class="about section" id="about">
-                <h2 class="section-title">About</h2>
-                <div class="about__container bd-grid">
-                    <div class="`about__img`">
-                        <img src="assets/img/my_picture.png" alt="">
-                    </div>
-                    <div>
-                        <h2 class="about__subtitle">My name is  Sam</h2>
-                        <p class="about__text"> I have done my bachelor of science in .</p>
-                        <p class="about__text"> I am interested in a machine learning and a web development. </p>
-                        <p class="about__text"> Beside my professional life, I enjoy other activities: playing soccer, traveling, ping-pong, chess, and playing guiter. I also love going camping with my family and friends. </p>
-
-                    </div>
-                </div>
-            </section>
-
-             <br>
-
-            <!--===== SKILLS =====-->
-            <section class="skills section" id="skills">
-                <h2 class="section-title">Skills</h2>
-
-                <div class="skills__container bd-grid">
-                    <div>
-                        <h2 class="skills__subtitle">Profesional Skills</h2>
-                        <p class="skills__text">Here are some of the tools and technologies I have explored during this amazing journey in the world of tech so far!!!</p>
-
-                        <br>
-
-
-                        <h3>Computer Languages</h3>
-
-                        <br>
-
-                         <!--===== Javascript =====-->
-                         <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-javascript skills__icon' ></i>
-                                <span class="skills__name">JAVASCRIPT</span>
-                            </div>
-                            <div class="skills__bar skills__js">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">65%</span>
-                            </div>
-                        </div>
-
-                        <!--===== Python =====-->
-
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class="devicon-python-plain colored" style="color:#4070f4; font-size:2rem;"></i>
-                                <span class="skills__name"> &nbsp;&nbsp;&nbsp;Python</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">70%</span>
-                            </div>
-                        </div>
-                        
-                         <!--===== C =====-->
-
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class="devicon-c-plain" style="color:#4070f4; font-size:2rem;"></i>
-                                <span class="skills__name"> &nbsp;&nbsp;&nbsp;C</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-                        </div>
-                        
-                        <!--===== Java =====-->
-
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class="devicon-java-plain-wordmark colored" style="color:#4070f4; font-size:2rem;"></i>
-                                <span class="skills__name"> &nbsp;&nbsp;&nbsp;Java</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">75%</span>
-                            </div>
-                        </div>          
-
-                        <!--===== Webdev =====-->
-
-                        <br>
-
-                        <h2>Web Developement Tools</h2>
-
-                        <br>
-
-                        <!--===== HTML =====-->
-                    <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-html5 skills__icon'></i>
-                                <span class="skills__name">HTML5</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-
-                        <!--===== CSS =====-->
-                        </div>
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-css3 skills__icon'></i>
-                                <span class="skills__name">CSS3</span>
-                            </div>
-                            <div class="skills__bar skills__css">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
-                        </div>
-
-                        <!-- 
-                          -===== Django =====--
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class="devicon-django-plain colored" style="color:#4070f4; font-size:2rem"></i>
-                                <span class="skills__name">&nbsp;&nbsp;&nbsp;Django</span>
-                            </div>
-                            <div class="skills__bar skills__ux">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">70%</span>
-                            </div>
-                        </div>
-                        -->
-
-                        <!--===== SQL =====-->
-                        <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='devicon-mysql-plain colored' style="color:#4070f4; font-size:2rem;   "></i>
-                                <span class="skills__name">&nbsp;&nbsp;&nbsp;SQL</span>
-                            </div>
-                            <div class="skills__bar skills__ux"> 
-
-                                <br>
-                                 <br>
-
-                            <h3>IDEs</h3>
-                                 <br>
-                                 <div class="skills__data">
-                                    <div class="skills__names">
-                                        <i class='devicon-pycharm-plain colored' style="color:#4070f4; font-size:2rem; "></i> <!-- class='bx bxs-paint skills__icon' -->
-                                        <span class="skills__name">&nbsp;&nbsp;&nbsp;PyCharm</span>
-                                    </div>
-                                    <div class="skills__bar skills__ux">
-
-                                    </div>
-                                    <div>
-                                        <span class="skills__percentage">75%</span>
-                                    </div>
-                                 </div>
-
-                                 <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='devicon-visualstudio-plain colored' style="color:#4070f4; font-size:2rem; "></i>
-                                <span class="skills__name"> &nbsp;&nbsp;&nbsp;Visual Studio</span>
-                            </div>
-                            <div class="skills__bar skills__ux">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">80%</span>
-                            </div>
-                        </div>
-                            </div>
-                            <div>
-                                <span class="skills__percentage">65%</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div>
-                        <img src="assets/img/learning_picture2.png" alt="" class="skills__img" ver>
-                    </div>
-                </div>
-            </section>
-
-            <br>
-            <br>
-            <br>
-            <br>
-            <!--===== PROJECT  =====-->
-
-            <section class="work section" id="work">
-                <h2 class="section-title">Projects</h2>
-                <div class="card" style="width: 40rem;">
-
-                   <!--===== Twitter topic modelling =====-->
-
-                    <img src="assets/img/work1.jpg" class="card-img-top" alt="">
-                    <div class="text-center">
-                         <h5 class="card-title">Twitter topic modelling</h5>
-                         <p class="card-text">Built LSTM(Long short term memory) using neural networks machine learning approach with 96% accuracy and 1.5 rsme , the model predicts live stock closing prices of various companies in real time. Used quandl api for fetching live stock data in python and by using flask web environment was integrated with the model.</p>
-                       <br>
-                        <a href="twitter.html" class="btn btn-primary">View Project</a>
-                    </div>
-
-                    <br>
-
-                    <!--===== Stocks closing predictions =====-->
-
-                     <img src="assets/img/work2.jpg" class="card-img-top" alt="">
-                    <div class="text-center">
-                         <h5 class="card-title">Stocks Closing Price Prediction</h5>
-                         <p class="card-text">Built LSTM(Long short term memory) using neural networks machine learning approach with 96% accuracy and 1.5 rsme , the model predicts live stock closing prices of various companies in real time. Used quandl api for fetching live stock data in python and by using flask web environment was integrated with the model.</p>
-                        <br>
-                        <a href="stocks.html" class="btn btn-primary">View Project</a>
-                    </div>
-
-                    <br>
-
-                      <!--===== BOOMBIKES SHARING MULTIPLE LINEAR REGRESSION =====-->
-
-                    <img src="assets/img/work3.jpg" class="card-img-top" alt="">
-                    <div class="text-center">
-                         <h5 class="card-title">BoomBikes sharing multiple linear regression</h5>
-                         <p class="card-text">Created a Multiple linear regression model with Training accuracy - 82.3% and Testing accuracy - 78.5% on a US bike-sharing provider BoomBikes dataset which recently got suffered considerable dips in their revenues due to the ongoing Corona pandemic to find out the demand for shared bikes once pandemic is ended with the available independent variables which can be used by the management to understand how exactly the demands vary with different features. Steps performed - Exploratory Analysis, Data Preparation - Dummy variables/Mapped Variables, Test train split, Feature Scaling, Model building - Features selection , Handling multicollinearity, Model Evaluation - Residual Analysis , Predictions , Finding result.</p>
-                       <br>
-                        <a href="boombikes.html" class="btn btn-primary">View Project</a>
-                    </div>
-
-                    <br>
-
-                </div>
-            </section>
-
-            <!--===== CONTACT =====-->
-            <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
-
-                <div class="contact__container bd-grid">
-                    <form action="" class="contact__form">
-                        <input type="text" placeholder="Name" class="contact__input">
-                        <input type="mail" placeholder="Email" class="contact__input">
-                        <input type="number" placeholder="Contact Number" class="contact__input">
-                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
-                        <input type="button" value="Submit`" class="contact__button button">
-                    </form>
-                </div>
-            </section>
-        </main>
-
-        <!--===== FOOTER =====-->
-        <footer class="footer">
-            <p class="footer__title">SAM</p>
-            <div class="footer__social"> <!-- -->
-               <!-- <a href="https://twitter.com/Shubham25403450" class="footer__icon"><i class='bx bxl-facebook' ></i></a> -->
-               <!-- <a href="https://www.instagram.com/shubh_shutterbug/" class="footer__icon"><i class='bx bxl-instagram' ></i></a> -->
-               <!--  <a href="https://www.linkedin.com/in/shubham-singh-2807/" class="footer__icon"><i class='bx bxl-linkedin' ></i></a> -->
-                 <a href="https://github.com/Sam-Rai?tab=projects" class="footer__icon"><i class='bx bxl-github' ></i></a>
-
-               <!-- <a href="#" class="footer__icon"><i class='bx bxl-twitter' ></i></a> -->
-
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio of Sam Rai, software engineer interested in web development and machine learning.">
+    <title>Sam Rai | Software Engineer</title>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <script src="assets/js/main.js" defer></script>
+</head>
+<body class="site site--home">
+    <header class="header">
+        <div class="header__container">
+            <div class="header__brand">
+                <a class="header__logo" href="index.html" aria-label="Sam Rai, home">Sam Rai<span class="header__logo-mark">.</span></a>
+                <p class="header__titles">Software Engineer | Computer Engineer | Industrial Software</p>
             </div>
-            <p>&#169; 2020 copyright all right reserved</p>
-        </footer>
+            <button class="header__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="header__toggle-line"></span>
+                <span class="header__toggle-line"></span>
+            </button>
+            <nav class="header__nav" id="primary-navigation" aria-label="Primary navigation">
+                <ul class="header__list">
+                    <li class="header__item"><a class="header__link header__link--active" href="index.html" aria-current="page">Home</a></li>
+                    <li class="header__item"><a class="header__link" href="experience.html">Experience</a></li>
+                    <li class="header__item"><a class="header__link" href="skills.html">Skills</a></li>
+                    <li class="header__item"><a class="header__link" href="projects.html">Projects</a></li>
+                    <li class="header__item"><a class="header__link" href="videos.html">Videos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
+    <main class="site-main">
+        <section class="home" aria-labelledby="home-heading">
+            <div class="home__container">
+                <div class="home__content">
+                    <p class="home__eyebrow">Software Engineer</p>
+                    <h1 class="home__title" id="home-heading">Hi, I'm <span class="home__title-accent">Sam Rai.</span></h1>
+                    <p class="home__description">Software and computer engineer with 4 years of professional experience developing and supporting software applications in industrial environments. I enjoy building practical software solutions, developing web applications, and exploring technologies such as automation and machine learning.</p>
+                    <div class="home__actions">
+                        <button class="home__action home__action--secondary" type="button" disabled aria-describedby="resume-download-note">Download Resume</button>
+                        <p class="home__resume-note" id="resume-download-note">Resume download will be available when the PDF is added.</p>
+                    </div>
+                    <ul class="home__socials" aria-label="Social profiles">
+                        <li>
+                            <a class="home__social-link" href="https://www.linkedin.com/in/sam-rai-nayuma706/" target="_blank" rel="noopener noreferrer">
+                                <img class="home__social-icon" src="media/images/LinkedIn.png" alt="LinkedIn logo">
+                                <span>LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="home__social-link" href="https://github.com/Sam-Rai" target="_blank" rel="noopener noreferrer">
+                                <img class="home__social-icon" src="media/images/GitHub.png" alt="GitHub logo">
+                                <span>GitHub</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="home__social-link" href="mailto:samrajalimrai@gmail.com">
+                                <img class="home__social-icon" src="media/images/Gmail.png" alt="Gmail logo">
+                                <span>Gmail</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <figure class="home__portrait">
+                    <img class="home__image" src="media/images/my_picture.png" width="594" height="1152" alt="Sam Rai in a dark sweater outdoors" decoding="async" fetchpriority="high">
+                    <figcaption class="home__portrait-caption">Sam Rai</figcaption>
+                </figure>
+            </div>
+        </section>
 
-        <!--===== SCROLL REVEAL =====-->
-        <script src="https://unpkg.com/scrollreveal"></script>
+        <section class="about" aria-labelledby="about-heading">
+            <div class="about__container">
+                <div>
+                    <p class="about__label">A little about me</p>
+                    <h2 class="about__heading" id="about-heading">About Me</h2>
+                </div>
+                <div class="about__content">
+                    <p class="about__text">I'm a Software and Computer Engineer with a Bachelor's degree in Computer Engineering from Iowa State University and four years of professional experience developing software solutions in an industrial environment. I'm passionate about building practical, user-focused applications and turning complex problems into reliable, efficient, and easy-to-use solutions.</p>
+                    <p class="about__text">My interests include software engineering, web development, emerging technologies, and machine learning. I'm always exploring new tools, learning modern technologies, and expanding my technical skills. What drives me most is the opportunity to solve real-world challenges through technology and create software that delivers meaningful value.</p>
+                    <p class="about__text">Beyond technology, I enjoy playing soccer, traveling, playing ping-pong and chess, and camping with family and friends. I believe curiosity, creativity, and continuous learning are essential not only to becoming a better engineer but also to growing as a person.</p>
+                    <ul class="about__interests" aria-label="Personal interests">
+                        <li class="about__interest">Soccer</li>
+                        <li class="about__interest">Travel</li>
+                        <li class="about__interest">Ping-pong</li>
+                        <li class="about__interest">Chess</li>
+                        <li class="about__interest">Camping</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+        <section class="contact" aria-labelledby="contact-heading">
+            <div class="contact__panel">
+                <div class="contact__content">
+                    <h2 class="contact__heading" id="contact-heading">Let’s connect</h2>
+                    <p class="contact__text">Find my work on GitHub, connect on LinkedIn, or send me an email.</p>
+                    <ul class="contact__links">
+                        <li>
+                            <a class="contact__link" href="https://github.com/Sam-Rai" target="_blank" rel="noopener noreferrer" aria-label="Visit my GitHub profile">
+                                <img class="contact__social-icon" src="media/images/GitHub.png" alt="GitHub logo">
+                                <span>Visit my GitHub</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="contact__link" href="https://www.linkedin.com/in/sam-rai-nayuma706/" target="_blank" rel="noopener noreferrer" aria-label="Visit my LinkedIn profile">
+                                <img class="contact__social-icon" src="media/images/LinkedIn.png" alt="LinkedIn logo">
+                                <span>Visit my LinkedIn</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="contact__link" href="mailto:samrajalimrai@gmail.com" aria-label="Send email to Sam Rai">
+                                <img class="contact__social-icon" src="media/images/Gmail.png" alt="Gmail logo">
+                                <span>Send Email</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <p class="contact__note">Email: samrajalimrai@gmail.com</p>
+                </div>
+                <div class="contact__decoration" aria-hidden="true">@</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+            <p class="footer__name">Sam Rai</p>
+            <p class="footer__copy">© 2026 Sam Rai</p>
+            <a class="footer__link" href="https://github.com/Sam-Rai?tab=projects" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer__link" href="https://www.linkedin.com/in/sam-rai-nayuma706/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+    </footer>
+</body>
 </html>

@@ -10,30 +10,10 @@
     <link rel="stylesheet" href="assets/css/footer.css">
     <link rel="stylesheet" href="assets/css/back-link.css">
     <link rel="stylesheet" href="assets/css/videos.css">
-    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/components.js" defer></script>
 </head>
 <body class="site site--videos">
-    <header class="header">
-        <div class="header__container">
-            <div class="header__brand">
-                <a class="header__logo" href="index.html" aria-label="Sam Rai, home">Sam Rai<span class="header__logo-mark">.</span></a>
-                <p class="header__titles">Software Engineer | Computer Engineer | Manufacturing Engineer</p>
-            </div>
-            <button class="header__toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
-                <span class="header__toggle-line"></span>
-                <span class="header__toggle-line"></span>
-            </button>
-            <nav class="header__nav" id="primary-navigation" aria-label="Primary navigation">
-                <ul class="header__list">
-                    <li class="header__item"><a class="header__link" href="index.html">Home</a></li>
-                    <li class="header__item"><a class="header__link" href="experience.html">Experience</a></li>
-                    <li class="header__item"><a class="header__link" href="skills.html">Skills</a></li>
-                    <li class="header__item"><a class="header__link" href="projects.html">Projects</a></li>
-                    <li class="header__item"><a class="header__link header__link--active" href="videos.html" aria-current="page">Videos</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <div id="header-container"></div>
 
     <main class="site-main">
         <section class="videos" aria-labelledby="videos-heading">
@@ -54,7 +34,7 @@
                     </div>
                     <div class="videos__content">
                         <h2 class="videos__title">Flashcards Application</h2>
-                        <p class="videos__description">An interactive flashcard application developed as part of my TripleTen software engineering program. This project demonstrates my understanding of HTML, CSS, JavaScript, DOM manipulation, and responsive web development.</p>
+                        <p class="videos__description">An interactive flashcard application that allows users to create, organize, and review flashcards through a user-friendly interface. Built with HTML, CSS, and JavaScript, the application features dynamic content rendering, DOM manipulation, event handling, and responsive design. This project demonstrates my ability to build interactive, functional web applications using core front-end technologies.</p>
                         <ul class="videos__technologies" aria-label="Technologies used">
                             <li class="videos__technology">HTML5</li>
                             <li class="videos__technology">CSS3</li>
@@ -94,11 +74,6 @@
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="footer__container">
-            <p class="footer__name">Sam Rai</p>
-            <p class="footer__copy">© 2026 Sam Rai</p>
-        </div>
-    </footer>
+    <div id="footer-container"></div>
 </body>
 </html>
